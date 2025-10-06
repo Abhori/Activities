@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f7fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.card {
+    display: flex;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    max-width: 700px;
+    width: 90%;
+    gap: 30px;
+    align-items: center;
+}
+.left {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-shrink: 0;
+    text-align: center;
+}
+.left img {
+    width: 120px;
+    height: 120px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.left h2 {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0;
+}
+.right {
+    flex: 1;
+}
+
+.right p {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+button {
+    padding: 10px 16px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #1e40af;
+}
+
+@media (max-width: 600px) {
+    .card {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .right  {
+        width: 100%;
+    }
+
+    .buttons {
+        justify-content: center;
+    }
+
+    .left {
+        margin-bottom: 15px;
+    }
+    .right p{
+        font-size: 15px;
+    }
+}
+    </style>
+
+</head>
+<body>
+    <div class="card">
+        <div class="left">
+            <img src="c:\Users\maity\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\TempState\852FF0553E01F89CFCF4EFC730E6BA0D\WhatsApp Image 2025-10-05 at 12.24.45_7e0575d9.jpg" alt="Profile Image">
+            <h2>Abhori Maity</h2>
+        </div>
+        <div class="right">
+            <p>
+                Web Designer & JavaScript Enthusiast.<br>
+                Loves clean, creative layouts and good coffee!
+            </p>
+            <div class="buttons">
+                <button>Contact</button>
+                <button>Portfolio</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
